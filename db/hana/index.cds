@@ -2,6 +2,8 @@
 //  Add Author.age and .lifetime with a DB-specific function
 //
 
+// add As it is from sap cds add sample
+
 using { AdminService } from '../../srv/admin-service';
 
 extend projection AdminService.Authors with {
